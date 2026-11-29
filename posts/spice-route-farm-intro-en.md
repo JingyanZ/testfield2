@@ -11,7 +11,7 @@
 
 <p class="lang-switch"><a href="/posts/spice-route-farm-intro/?lang=zh">中文版</a></p>
 
-![Spice Route Farm — مزرعة طريق التوابل](/images/spice-route-farm/banner-ar.jpg)
+![Spice Route Farm — مزرعة طريق التوابل](/images/spice-route-farm/banner-en-ar.jpg)
 
 As a gamer, the two genres I've spent the most hours on are:
 
@@ -27,13 +27,13 @@ So I've long wanted to make a cozy game: something you can pass a little time wi
 
 Think of Stardew Valley and Story of Seasons: all the little events that come from getting to know your friends in town, exploring the map, discovering and crafting things. Don't Starve is more or less the hard-mode survival version of that.
 
-![Stories with your friends at the souq](/images/spice-route-farm/story.jpg)
+![Stories with your friends at the souq](/images/spice-route-farm/story-en.jpg)
 
 The idea for Spice Route Farm started in a chat with an AI. I said I grow vegetables, but a plain farming game would be too boring. And since I've worked in the Middle East for several years, my mind went to spices, the Silk Road and the old trade routes. That's how Spice Route Farm got started.
 
-![Growing spices in the courtyard](/images/spice-route-farm/farm.jpg)
+![Growing spices in the courtyard](/images/spice-route-farm/farm-en.jpg)
 
-![Riding a camel to deliver orders around the souq](/images/spice-route-farm/delivery.jpg)
+![Riding a camel to deliver orders around the souq](/images/spice-route-farm/delivery-en.jpg)
 
 The first test build of the game is now live. The web version keeps getting updates, and the Android version is in closed testing on Google Play. I hope it keeps getting more fun.
 
