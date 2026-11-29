@@ -11,7 +11,7 @@
 
 <p class="lang-switch"><a href="/posts/spice-route-farm-intro/?lang=zh">中文版</a></p>
 
-![Spice Route Farm](/images/spice-route-farm/banner.jpg)
+![Spice Route Farm — مزرعة طريق التوابل](/images/spice-route-farm/banner-ar.jpg)
 
 As a gamer, the two genres I've spent the most hours on are:
 
