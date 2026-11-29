@@ -1232,7 +1232,35 @@ MARKDOWN_EXTENSIONS = ['markdown.extensions.fenced_code', 'markdown.extensions.c
 # before </head>
 # (translatable)
 # EXTRA_HEAD_DATA = ""
-EXTRA_HEAD_DATA = '<link rel="stylesheet" href="/assets/css/custom.css">'
+EXTRA_HEAD_DATA = '<link rel="stylesheet" href="/assets/css/custom.css">' + """
+<script>
+/* 中英双语文章：浏览器语言不含中文（简/繁）时跳到英文版，含中文时留在/跳回中文版。
+   在 LANG_PAIRS 里登记 中文路径 -> 英文路径。链接加 ?lang=zh / ?lang=en 可手动指定，并记住选择。 */
+(function () {
+  var LANG_PAIRS = {
+    "/posts/spice-route-farm-intro/": "/posts/spice-route-farm-intro-en/"
+  };
+  var path = location.pathname.replace(/index\\.html$/, "");
+  if (path.slice(-1) !== "/") path += "/";
+  var zhPath = null, enPath = null;
+  for (var k in LANG_PAIRS) {
+    if (path === k || path === LANG_PAIRS[k]) { zhPath = k; enPath = LANG_PAIRS[k]; }
+  }
+  if (!zhPath) return;
+  var forced = (location.search.match(/[?&]lang=(zh|en)\\b/) || [])[1];
+  try {
+    if (forced) localStorage.setItem("tf_lang", forced);
+    else forced = localStorage.getItem("tf_lang");
+  } catch (e) {}
+  var want = forced;
+  if (!want) {
+    var primary = (navigator.languages && navigator.languages[0]) || navigator.language || navigator.userLanguage || "";
+    want = /^zh/i.test(primary) ? "zh" : "en";
+  }
+  var target = want === "zh" ? zhPath : enPath;
+  if (path !== target) location.replace(target + location.hash);
+})();
+</script>"""
 # Google Analytics or whatever else you use. Added to the bottom of <body>
 # in the default template (base.tmpl).
 # (translatable)

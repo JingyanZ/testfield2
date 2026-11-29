@@ -1,5 +1,5 @@
 <!--
-.. title: 我为什么想做一款闲适的小游戏：Spice Route Farm
+.. title: 《香路小庄园》Spice Route Farm：在海湾老集市里种香料、送订单
 .. slug: spice-route-farm-intro
 .. date: 2026-11-29 15:00:00 UTC+04:00
 .. tags: Spice Route Farm, 香路小庄园, 游戏, 独立游戏, 放置游戏
@@ -7,6 +7,8 @@
 .. description: 一个玩家为什么想做一款闲适、温情、不占用太多时间的小游戏
 .. type: text
 -->
+
+<p class="lang-switch"><a href="/posts/spice-route-farm-intro-en/?lang=en">English</a></p>
 
 ![香路小庄园 Spice Route Farm](/images/spice-route-farm/banner.jpg)
 
