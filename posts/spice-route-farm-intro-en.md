@@ -2,7 +2,7 @@
 .. title: Spice Route Farm: Growing Spices and Delivering Orders in an Old Gulf Souq
 .. slug: spice-route-farm-intro-en
 .. date: 2026-11-29 15:00:00 UTC+04:00
-.. tags: Spice Route Farm, game, indie game, idle game, private
+.. tags: Spice Route Farm, game, indie game, idle game
 .. category: Games
 .. description: Why a long-time player wanted to make a cozy, warm little game that doesn't eat up your time
 .. status: private
