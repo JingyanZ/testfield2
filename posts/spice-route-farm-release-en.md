@@ -1,7 +1,7 @@
 <!--
 .. title: Spice Route Farm Is Officially Out
 .. slug: spice-route-farm-release-en
-.. date: 2026-12-13 20:30:00 UTC+04:00
+.. date: 2026-12-13 20:00:00 UTC+04:00
 .. tags: Spice Route Farm, game, indie game, idle game
 .. category: Games
 .. description: From planting and delivery orders, to friend stories and chapters, to an exploring caravan: Spice Route Farm is now live on Google Play

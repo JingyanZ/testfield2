@@ -1,7 +1,7 @@
 <!--
 .. title: Spice Route Farm 正式版发布了
 .. slug: spice-route-farm-release
-.. date: 2026-12-13 20:30:00 UTC+04:00
+.. date: 2026-12-13 20:00:00 UTC+04:00
 .. tags: Spice Route Farm, 香路小庄园, 游戏, 独立游戏, 放置游戏
 .. category: Games
 .. description: 从种植和配送订单，到好友故事和章节，再到探索商队：《香路小庄园》正式版已在 Google Play 上线
